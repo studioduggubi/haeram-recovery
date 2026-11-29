@@ -2,12 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://recovery.haeram-law.com/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <image:image>
       <image:loc>https://recovery.haeram-law.com/assets/office-consultation.jpg</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://recovery.haeram-law.com/assets/portrait-source-a-v32.webp</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/index.html</loc>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/recovery-cost.html</loc>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/recovery-or-bankruptcy.html</loc>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/why-debt-grows.html</loc>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/does-tax-pay-debt.html</loc>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/self-employed-debt.html</loc>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/car-and-deposit.html</loc>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/first-overdue-payment.html</loc>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/borrowing-to-pay-debt.html</loc>
+  </url>
+  <url>
+    <loc>https://recovery.haeram-law.com/guide/debt-and-living-expenses.html</loc>
   </url>
 </urlset>
