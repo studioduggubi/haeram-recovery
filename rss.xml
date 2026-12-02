@@ -1,11 +1,147 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <rss version="2.0">
   <channel>
     <title>해람법무사 회생·파산 가이드</title>
     <link>https://recovery.haeram-law.com/guide/index.html</link>
     <description>개인회생·개인파산의 절차, 비용 및 준비사항을 정리한 해람법무사 가이드입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:09:54 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:30:38 +0900</lastBuildDate>
+    <item>
+      <title>매달 80만 원씩 갚는데 왜 빚은 그대로일까요?</title>
+      <link>https://recovery.haeram-law.com/guide/why-debt-grows.html</link>
+      <guid>https://recovery.haeram-law.com/guide/why-debt-grows.html</guid>
+      <description>    &lt;header class="article-title"&gt;
+      &lt;p class="guide-tag"&gt;채무 점검&lt;/p&gt;
+      &lt;h1&gt;매달 80만 원씩 갚는데 왜 빚은 그대로일까요?&lt;/h1&gt;
+      &lt;p class="article-lead"&gt;지난달 통장에서 80만 원이 빠져나갔어도 대출원금이 80만 원 줄었다고 보기는 어렵습니다. 납입액 중 원금으로 얼마가 들어갔는지, 그달에 새로 빌린 돈이 얼마인지부터 확인해 보세요.&lt;/p&gt;
+      &lt;p class="guide-byline"&gt;해람법무사 · &lt;time datetime="2026-12-02"&gt;2026. 12. 02&lt;/time&gt; 수정&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;section&gt;
+      &lt;h2&gt;80만 원을 냈는데 빚이 15만 원 늘어난 한 달&lt;/h2&gt;
+      &lt;p&gt;월초에 여러 금융회사에 남은 대출원금이 모두 5,000만 원이었다고 가정해 보겠습니다. 이번 달에 낸 80만 원은 명세서에서 이자 65만 원과 상환원금 15만 원으로 나뉩니다. 그런데 월말에 생활비로 카드론 30만 원을 새로 받았습니다.&lt;/p&gt;
+      &lt;table class="guide-figures"&gt;&lt;caption&gt;한 달 동안 달라진 대출원금 · 가상 예시&lt;/caption&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;명세서에서 찾을 항목&lt;/th&gt;&lt;th scope="col"&gt;금액&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+      &lt;tr&gt;&lt;th scope="row"&gt;월초 대출원금 합계&lt;/th&gt;&lt;td&gt;5,000만 원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;th scope="row"&gt;이번 달 갚은 원금&lt;/th&gt;&lt;td&gt;−15만 원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;th scope="row"&gt;새로 받은 대출&lt;/th&gt;&lt;td&gt;+30만 원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;th scope="row"&gt;월말 대출원금 합계&lt;/th&gt;&lt;td&gt;&lt;strong&gt;5,015만 원&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+      &lt;p&gt;이자 65만 원은 그동안 돈을 빌려 쓴 비용입니다. 이자까지 모두 납부했고 다른 거래가 없다는 가정에서, 이번 달 원금은 15만 원 늘었습니다. 새로 빌린 돈이 없었다면 월말 원금은 4,985만 원입니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section&gt;
+      &lt;h2&gt;통장 출금액 옆에 무엇을 적어야 할까요?&lt;/h2&gt;
+      &lt;p&gt;은행 앱에서 대출 한 건의 ‘상환내역’이나 ‘거래내역’을 열어 보세요. 출금일 옆에 &lt;strong&gt;상환원금, 납부이자, 상환 후 잔액&lt;/strong&gt;을 적습니다. 그다음 다른 은행과 카드사의 대출도 같은 날짜 기준으로 합치세요. 한 대출을 전부 갚은 날 다른 대출을 새로 받았다면 두 거래를 함께 적어야 전체 원금의 변화를 볼 수 있습니다.&lt;/p&gt;
+      &lt;p&gt;실제 월말 잔액이 계산과 다르면 조회일, 빠진 대출, 이자나 수수료가 잔액에 포함된 항목부터 대조하세요. 카드 명세서의 이번 달 결제예정액과 대출원금 잔액은 항목을 나눠 적으면 비교하기 쉽습니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section id="section-1"&gt;
+      &lt;h2&gt;1. 빚이 시작된 날을 찾아보세요&lt;/h2&gt;
+      &lt;p&gt;처음 부족했던 돈의 용도가 생활비였는지, 사업 운영비였는지, 일회성 지출이었는지 적어 보세요. 한 번의 지출과 매달 되풀이되는 적자를 구분하는 출발점입니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section id="section-2"&gt;
+      &lt;h2&gt;2. 카드값을 넘긴 내역을 찾으세요&lt;/h2&gt;
+      &lt;p&gt;리볼빙이나 카드대출이 있다면 청구서에서 이월 잔액, 이자·수수료, 이번 달 낸 금액을 각각 표시하세요. 결제한 돈만 보고 있으면 전체 잔액이 어떻게 바뀌었는지 놓치기 쉽습니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section id="section-3"&gt;
+      &lt;h2&gt;3. 갑자기 늘어난 지출을 표시하세요&lt;/h2&gt;
+      &lt;p&gt;치료비나 수리비처럼 예상하기 어려운 지출이 있었는지 적어 보세요. 앞으로 반복될 비용이라면 다음 달 현금 흐름을 볼 때도 포함합니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section id="section-4"&gt;
+      &lt;h2&gt;4. 상환에 쓴 자산을 별도로 기록하세요&lt;/h2&gt;
+      &lt;p&gt;예금을 해지하거나 물건을 판 돈으로 갚았다면 금액과 날짜를 따로 적으세요. 일회성 자금까지 앞으로 매달 들어올 수입으로 잡으면 실제 상환 여력을 가늠하기 어렵습니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section class="article-checklist" aria-labelledby="checklist-title"&gt;
+      &lt;h2 id="checklist-title"&gt;상담 전에 정리할 자료&lt;/h2&gt;
+      &lt;ul&gt;
+        &lt;li&gt;최근 몇 달 카드 명세서와 대출 잔액을 모으기&lt;/li&gt;
+        &lt;li&gt;이자·수수료와 원금 납부액을 구분하기&lt;/li&gt;
+        &lt;li&gt;매달 반복되는 부족분을 한 줄로 적기&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/section&gt;
+    &lt;section class="article-video" aria-labelledby="article-video-title"&gt;
+      &lt;h2 id="article-video-title"&gt;해람법무사 원본 영상&lt;/h2&gt;
+      &lt;div class="article-player" data-guide-player data-video-id="arewTaDJp4s" data-video-title="빚이 줄지 않을 때 확인할 네 가지" data-format="standard"&gt;
+        &lt;button hidden type="button" class="video-poster youtube-choice" data-video-id="arewTaDJp4s" aria-label="빚이 줄지 않을 때 확인할 네 가지 영상 재생"&gt;
+          &lt;img src="https://i.ytimg.com/vi/arewTaDJp4s/hqdefault.jpg" width="480" height="360" alt="" loading="lazy" decoding="async"&gt;
+          &lt;span aria-hidden="true"&gt;▶&lt;/span&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;a class="video-link" href="https://www.youtube.com/watch?v=arewTaDJp4s" target="_blank" rel="noopener noreferrer"&gt;YouTube에서 영상 보기 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;
+    &lt;/section&gt;
+    &lt;section class="article-sources" aria-labelledby="sources-title"&gt;
+      &lt;h2 id="sources-title"&gt;근거 자료&lt;/h2&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href="https://www.standardchartered.co.kr/np/kr/cm/fc/CalculatorLoan3.jsp"&gt;SC제일은행 · 상환원금과 이자를 보여주는 대출 계산기 ↗&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.ccrs.or.kr/"&gt;신용회복위원회 · 채무 상담 안내 ↗&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/section&gt;</description>
+    </item>
+    <item>
+      <title>대환대출로 월 납입액이 줄면 총이자도 줄까요?</title>
+      <link>https://recovery.haeram-law.com/guide/refinance-term-and-interest.html</link>
+      <guid>https://recovery.haeram-law.com/guide/refinance-term-and-interest.html</guid>
+      <description>    &lt;header class="article-title"&gt;
+      &lt;p class="guide-tag"&gt;대출 비교&lt;/p&gt;
+      &lt;h1&gt;대환대출로 월 납입액이 줄면 총이자도 줄까요?&lt;/h1&gt;
+      &lt;p class="article-lead"&gt;금리가 낮아져도 갚는 기간이 길어지면 앞으로 낼 이자의 합계는 늘 수 있습니다. 대환 조건을 볼 때는 월 납입액 옆에 마지막 납입일과 그날까지 낼 총이자를 함께 적어 보세요.&lt;/p&gt;
+      &lt;p class="guide-byline"&gt;해람법무사 · &lt;time datetime="2026-12-02"&gt;2026. 12. 02&lt;/time&gt; 게시&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;section&gt;
+      &lt;h2&gt;같은 1,000만 원을 2년과 5년으로 나눠 갚으면&lt;/h2&gt;
+      &lt;p&gt;오늘 기준 대출원금이 1,000만 원 남았고, 매달 같은 금액의 원리금을 내는 경우를 가정했습니다. 세 조건 모두 고정금리, 거치기간 없음, 매월 말 납입입니다. 수수료는 제외하고 연이율을 12로 나눈 월이율로 계산했습니다.&lt;/p&gt;
+      &lt;table class="guide-figures"&gt;&lt;caption&gt;오늘부터 완납할 때까지 · 원 단위 반올림&lt;/caption&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;금리와 남은 기간&lt;/th&gt;&lt;th scope="col"&gt;월 납입액&lt;/th&gt;&lt;th scope="col"&gt;총이자&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+      &lt;tr&gt;&lt;th scope="row"&gt;현재 연 10% · 2년&lt;/th&gt;&lt;td&gt;461,449원&lt;/td&gt;&lt;td&gt;1,074,782원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;th scope="row"&gt;대환 연 8% · 2년&lt;/th&gt;&lt;td&gt;452,273원&lt;/td&gt;&lt;td&gt;854,550원&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;th scope="row"&gt;대환 연 8% · 5년&lt;/th&gt;&lt;td&gt;202,764원&lt;/td&gt;&lt;td&gt;2,165,837원&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+      &lt;p&gt;2년을 유지하면 금리 인하로 총이자가 약 22만 원 줄어듭니다. 5년으로 늘리면 지금보다 매달 약 26만 원 적게 내지만, 36개월을 더 갚으면서 총이자는 약 109만 원 늘어납니다. 월 부담을 줄일 필요가 있다면, 그 대가가 얼마인지까지 보고 결정할 수 있습니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section&gt;&lt;h2&gt;은행에서 받은 두 상환표는 오늘 날짜에 맞춰 놓으세요&lt;/h2&gt;
+      &lt;p&gt;기존 대출은 &lt;strong&gt;지금부터 남은 이자&lt;/strong&gt;를 확인하세요. 이미 낸 이자까지 넣으면 대환으로 절약할 수 있는 금액이 부풀어집니다. 새 대출은 같은 잔액을 기준으로 상환예정표를 받고, 기존 대출의 중도상환수수료와 새로 부담할 비용이 있는지도 확인합니다.&lt;/p&gt;
+      &lt;p&gt;예를 들어 같은 2년 대환으로 줄어드는 이자가 약 22만 원인데 갈아타는 비용이 25만 원이라면, 완납까지 드는 비용은 오히려 약 3만 원 늘어납니다. 실제 납입액은 이자 계산 일수와 납입일, 금리 변동, 중도상환 시점에 따라 달라집니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section class="article-checklist"&gt;&lt;h2&gt;대환 뒤에도 생활비를 다시 빌리게 될까요?&lt;/h2&gt;
+      &lt;p&gt;월소득에서 주거비와 생활비, 새 대출 납입액, 남아 있는 다른 빚의 납입액을 차례로 빼 보세요. 다음 결제일까지 부족한 돈이 남는다면 그 금액을 적어 두세요. 상담에서 대출 조건을 바꾸는 것만으로 충분한지 살펴볼 때 출발점이 됩니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section class="article-sources" aria-labelledby="sources-title"&gt;
+      &lt;h2 id="sources-title"&gt;근거 자료&lt;/h2&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href="https://www.standardchartered.co.kr/np/kr/cm/fc/CalculatorLoan3.jsp"&gt;SC제일은행 · 상환원금과 이자를 보여주는 대출 계산기 ↗&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/section&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 22:30:38 +0900</pubDate>
+    </item>
+    <item>
+      <title>은행에 갚는 돈과 개인회생 월 변제금은 어떻게 다른가요?</title>
+      <link>https://recovery.haeram-law.com/guide/loan-payment-and-recovery.html</link>
+      <guid>https://recovery.haeram-law.com/guide/loan-payment-and-recovery.html</guid>
+      <description>    &lt;header class="article-title"&gt;
+      &lt;p class="guide-tag"&gt;변제금 안내&lt;/p&gt;
+      &lt;h1&gt;은행에 갚는 돈과 개인회생 월 변제금은 어떻게 다른가요?&lt;/h1&gt;
+      &lt;p class="article-lead"&gt;은행에 매달 90만 원을 갚고 있다는 사실만으로 개인회생 월 변제금을 알 수는 없습니다. 은행 납입액은 대출 약정에서 정하고, 개인회생에서는 앞으로 벌 소득과 인정되는 생활비, 보유 재산 등을 바탕으로 변제계획을 세워 법원이 심사합니다.&lt;/p&gt;
+      &lt;p class="guide-byline"&gt;해람법무사 · &lt;time datetime="2026-12-02"&gt;2026. 12. 02&lt;/time&gt; 게시&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;section&gt;&lt;h2&gt;은행 상환표와 개인회생 서류가 묻는 질문&lt;/h2&gt;
+      &lt;table class="guide-figures"&gt;&lt;caption&gt;월 납입액을 살펴볼 때 필요한 자료&lt;/caption&gt;&lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;은행 대출&lt;/th&gt;&lt;th scope="col"&gt;개인회생 변제계획&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+      &lt;tr&gt;&lt;td&gt;얼마를 어떤 금리로, 언제까지 빌렸나요?&lt;/td&gt;&lt;td&gt;앞으로 어느 정도의 소득을 기대할 수 있나요?&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;매달 갚는 원금과 이자는 각각 얼마인가요?&lt;/td&gt;&lt;td&gt;세금·보험료 등과 생활에 필요한 돈을 공제하면 얼마가 남나요?&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;대출 약정서와 상환예정표를 봅니다.&lt;/td&gt;&lt;td&gt;소득·지출 자료와 재산·채무 내역을 함께 봅니다.&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+      &lt;p&gt;채무자회생법 제579조 제4호는 예상되는 소득에서 법정 공제 항목과 법원이 정하는 생계비 등을 뺀 금액을 ‘가용소득’으로 정합니다. 영업소득이 있다면 사업을 유지하는 데 필요한 비용도 살핍니다. 급여명세서에서 세금·보험료를 이미 뺀 금액을 쓴 경우 같은 항목을 두 번 공제하지 않도록 주의하세요.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section&gt;&lt;h2&gt;월급 250만 원이라면 어느 숫자까지 알 수 있을까요?&lt;/h2&gt;
+      &lt;p&gt;설명을 위해, 법정 세금·보험료 등을 공제한 뒤 월소득이 250만 원이고 다른 소득이나 영업비용이 없는 급여소득자를 가정해 봅니다. 법원이 인정하는 생계비를 예시로 180만 원이라고 놓으면 남는 금액은 &lt;strong&gt;250만 원 − 180만 원 = 70만 원&lt;/strong&gt;입니다.&lt;/p&gt;
+      &lt;p&gt;여기서 180만 원은 계산을 보여주기 위한 가정입니다. 실제 생계비는 부양가족과 주거 등 사정과 자료를 토대로 법원이 정합니다. 70만 원은 이 예시의 가용소득이고, 여기에 기존 은행 납입액 90만 원을 생활비처럼 한 번 더 빼지 않습니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section&gt;&lt;h2&gt;소득이 같아도 전세보증금과 재산을 따로 묻는 이유&lt;/h2&gt;
+      &lt;p&gt;법원은 계획대로 갚을 수 있는지와 함께, 원칙적으로 채권자가 계획에 따라 받을 총액이 파산으로 배당받을 총액에 미치는지도 봅니다. 이를 ‘청산가치 보장’이라고 합니다. 그래서 월소득만 가지고 최종 월 변제금을 확정하기 어렵습니다.&lt;/p&gt;
+      &lt;p&gt;예컨대 전세보증금이 있다면 보증금 액수와 관련 담보·대출 내역을 함께 준비하세요. 급여명세서, 임대차계약서, 대출 잔액 자료를 나란히 보면 어떤 금액이 매달 들어오는 수입이고 어떤 금액이 보유 재산인지부터 구분할 수 있습니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section class="article-sources" aria-labelledby="sources-title"&gt;
+      &lt;h2 id="sources-title"&gt;근거 자료&lt;/h2&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032273697"&gt;국가법령정보센터 · 채무자회생법 제579조 제4호 (가용소득) ↗&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;amp;lsJoLnkSeq=1032273771"&gt;국가법령정보센터 · 채무자회생법 제614조 (변제계획 인가 요건) ↗&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://slb.scourt.go.kr/rel/information/qna/member_manual.pdf#page=289"&gt;서울회생법원 · 개인회생 변제계획 인가 요건 해설 (PDF) ↗&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/section&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 22:30:38 +0900</pubDate>
+    </item>
     <item>
       <title>개인회생 비용, 어디에 얼마나 내나요?</title>
       <link>https://recovery.haeram-law.com/guide/recovery-cost.html</link>
@@ -83,52 +219,6 @@
       &lt;ul&gt;
         &lt;li&gt;&lt;a href="https://www.scourt.go.kr/judiciary/duty/insolvency/index.html"&gt;대한민국 법원 회생·파산 안내 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
         &lt;li&gt;&lt;a href="https://swb.scourt.go.kr/rel/guide/personal_r/index.jsp"&gt;법원 개인회생절차 안내 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
-      &lt;/ul&gt;
-      &lt;p&gt;이 글은 일반적인 안내입니다. 구체적인 신청 요건과 결과는 개별 사정과 법원 판단에 따라 달라집니다.&lt;/p&gt;
-    &lt;/section&gt;</description>
-    </item>
-    <item>
-      <title>빚이 줄지 않을 때 확인할 네 가지</title>
-      <link>https://recovery.haeram-law.com/guide/why-debt-grows.html</link>
-      <guid>https://recovery.haeram-law.com/guide/why-debt-grows.html</guid>
-      <description>&lt;header class="article-title"&gt;
-      &lt;p class="guide-tag"&gt;채무 점검&lt;/p&gt;
-      
-      &lt;p class="article-lead"&gt;열심히 갚고 있는데 잔액이 줄지 않는다면, 최근 잔액과 지난 몇 달간의 명세서를 펼쳐 돈이 다시 부족해지는 지점을 찾아보세요.&lt;/p&gt;
-    &lt;/header&gt;
-    &lt;section id="section-1"&gt;
-      &lt;h2&gt;1. 빚이 시작된 날을 찾아보세요&lt;/h2&gt;
-      &lt;p&gt;처음 부족했던 돈의 용도가 생활비였는지, 사업 운영비였는지, 일회성 지출이었는지 적어 보세요. 한 번의 지출과 매달 되풀이되는 적자를 구분하는 출발점입니다.&lt;/p&gt;
-    &lt;/section&gt;
-    &lt;section id="section-2"&gt;
-      &lt;h2&gt;2. 카드값을 넘긴 내역을 찾으세요&lt;/h2&gt;
-      &lt;p&gt;리볼빙이나 카드대출이 있다면 청구서에서 이월 잔액, 이자·수수료, 이번 달 낸 금액을 각각 표시하세요. 결제한 돈만 보고 있으면 전체 잔액이 어떻게 바뀌었는지 놓치기 쉽습니다.&lt;/p&gt;
-    &lt;/section&gt;
-    &lt;section id="section-3"&gt;
-      &lt;h2&gt;3. 갑자기 늘어난 지출을 표시하세요&lt;/h2&gt;
-      &lt;p&gt;치료비나 수리비처럼 예상하기 어려운 지출이 있었는지 적어 보세요. 앞으로 반복될 비용이라면 다음 달 현금 흐름을 볼 때도 포함합니다.&lt;/p&gt;
-    &lt;/section&gt;
-    &lt;section id="section-4"&gt;
-      &lt;h2&gt;4. 상환에 쓴 자산을 별도로 기록하세요&lt;/h2&gt;
-      &lt;p&gt;예금을 해지하거나 물건을 판 돈으로 갚았다면 금액과 날짜를 따로 적으세요. 일회성 자금까지 앞으로 매달 들어올 수입으로 잡으면 실제 상환 여력을 가늠하기 어렵습니다.&lt;/p&gt;
-    &lt;/section&gt;
-    &lt;section class="article-checklist" aria-labelledby="checklist-title"&gt;
-      &lt;h2 id="checklist-title"&gt;상담 전에 정리할 자료&lt;/h2&gt;
-      &lt;ul&gt;
-        &lt;li&gt;최근 몇 달 카드 명세서와 대출 잔액을 모으기&lt;/li&gt;
-        &lt;li&gt;이자·수수료와 원금 납부액을 구분하기&lt;/li&gt;
-        &lt;li&gt;매달 반복되는 부족분을 한 줄로 적기&lt;/li&gt;
-      &lt;/ul&gt;
-    &lt;/section&gt;
-    &lt;section class="article-video" aria-labelledby="article-video-title"&gt;
-      &lt;h2 id="article-video-title"&gt;해람법무사 원본 영상&lt;/h2&gt;
-      
-      &lt;a class="video-link" href="https://www.youtube.com/watch?v=arewTaDJp4s" target="_blank" rel="noopener noreferrer"&gt;YouTube에서 영상 보기 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;
-    &lt;/section&gt;
-    &lt;section class="article-sources" aria-labelledby="sources-title"&gt;
-      &lt;h2 id="sources-title"&gt;공식 안내 자료&lt;/h2&gt;
-      &lt;ul&gt;
-        &lt;li&gt;&lt;a href="https://www.ccrs.or.kr/"&gt;신용회복위원회 채무 상담·채무조정 안내 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
       &lt;/ul&gt;
       &lt;p&gt;이 글은 일반적인 안내입니다. 구체적인 신청 요건과 결과는 개별 사정과 법원 판단에 따라 달라집니다.&lt;/p&gt;
     &lt;/section&gt;</description>
