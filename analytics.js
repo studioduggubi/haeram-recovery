@@ -8,6 +8,18 @@
  if(!options&&doc){try{config=JSON.parse(doc.getElementById('analytics-config')?.textContent||'{}');}catch{}}
  const sections=new Set(['home','solutions','start','about','process','youtube','faq','contact']);
  const terms=new Set(["인천개인회생","인천개인파산","인천개인회생법무사","인천개인파산법무사","인천서구개인회생","인천개인회생상담","인천개인회생신청","인천개인회생비용","인천개인파산상담","해람법무사","김해람법무사","인천서해구개인회생","개인회생","개인회생상담","회생상담","개인회생법무사","개인회생법무사비용","개인회생비용","개인회생신청","개인회생신청방법","개인회생신청자격","개인회생전문법무사","개인회생절차"]);
+ const naverCampaign='haeram_incheon_recovery_test';
+ const naverGroups=new Set([
+  'grp-a001-01-000000075937312','grp-a001-01-000000075937927',
+  'grp-a001-01-000000075937932','grp-a001-01-000000075938383'
+ ]);
+ const googleCampaigns=new Set(['haeram_recovery_google_exact','haeram_recovery_discover']);
+ const campaignFields=['utm_source','utm_medium','utm_campaign','utm_id','utm_content','utm_term','utm_source_platform'];
+ const campaignValue=(key,value)=>key==='utm_term'
+  ?terms.has(value)
+  :/^[a-z][a-z0-9_-]{0,99}$/i.test(value||'');
+ const attributionKey='haeram.analytics.ad-context.v1';
+ const attributionTtl=30*60*1000;
  const errors=new Set(['phone_required','invalid_phone','consent_required','backend_unconfirmed']);
  const placements=new Set(['header','mobile_dock','home','solutions','start','about','process','youtube','faq','contact','footer']);
  const dl=env.dataLayer=env.dataLayer||[];
@@ -16,19 +28,69 @@
  let accepted=[];
  try{const stored=JSON.parse(env.sessionStorage?.getItem('haeram.analytics.accepted.v1')||'[]');if(Array.isArray(stored))accepted=stored.filter(id=>typeof id==='string'&&/^[a-f0-9-]{36}$/i.test(id)).slice(-40);}catch{}
  const acceptedIds=new Set(accepted);
+ function campaignParams(query){
+  const params=new URLSearchParams();
+  for(const key of campaignFields){
+   const value=query.get(key);
+   if(campaignValue(key,value))params.set(key,value);
+  }
+  const isNaver=params.get('utm_source')==='naver'&&params.get('utm_medium')==='cpc'&&params.get('utm_campaign')===naverCampaign;
+  if(isNaver||naverGroups.has(query.get('n_ad_group'))){
+   params.set('utm_source','naver');
+   params.set('utm_medium','cpc');
+   params.set('utm_campaign',naverCampaign);
+   const term=query.get('n_keyword');
+   if(terms.has(term))params.set('utm_term',term);
+   const media=query.get('n_media');
+   if(/^[1-9][0-9]{0,18}$/.test(media||'')){
+    const parts=['naver','m'+media];
+    const ad=query.get('n_ad');
+    const keyword=query.get('n_keyword_id');
+    if(/^nad-a[0-9]{3}-[0-9]{2}-[0-9]{15}$/.test(ad||''))parts.push(ad);
+    if(/^nkw-a[0-9]{3}-[0-9]{2}-[0-9]{15}$/.test(keyword||''))parts.push(keyword);
+    const manualContent=params.get('utm_content');
+    if(manualContent)parts.push(manualContent.slice(0,100-parts.join('_').length-1));
+    params.set('utm_content',parts.filter(Boolean).join('_'));
+   }
+  }
+  if(params.get('utm_source')==='google'&&params.get('utm_medium')==='cpc'&&googleCampaigns.has(params.get('utm_campaign'))){
+   for(const key of ['gclid','gbraid','wbraid']){
+    const value=query.get(key);
+    if(/^[A-Za-z0-9_-]{8,180}$/.test(value||''))params.set(key,value);
+   }
+  }
+  return params;
+ }
  function safeUrl(raw,keepCampaign){
   try{
    const url=new URL(raw);
    if(!/^https?:$/.test(url.protocol))return '';
    const safe=new URL(url.origin+url.pathname);
-   if(keepCampaign){
-    for(const key of ['utm_source','utm_medium','utm_campaign','utm_id','utm_content','utm_term','utm_source_platform']){
-     const value=url.searchParams.get(key);
-     if(!value)continue;
-     const allowed=key==='utm_term'?terms.has(value):/^[a-z][a-z0-9_-]{0,99}$/i.test(value);
-     if(allowed)safe.searchParams.set(key,value);
+   if(!keepCampaign)return safe.href;
+   const params=campaignParams(url.searchParams);
+   const serialized=params.toString();
+   safe.search=serialized;
+   if(env.navigator?.globalPrivacyControl||env.navigator?.doNotTrack==='1')return safe.href;
+   try{
+    const storage=env.sessionStorage;
+    if(serialized){
+     const stored=new URLSearchParams(params);
+     for(const key of ['gclid','gbraid','wbraid'])stored.delete(key);
+     storage?.setItem(attributionKey,JSON.stringify({savedAt:Date.now(),params:stored.toString()}));
+    }else if(doc?.referrer&&new URL(doc.referrer).origin===url.origin){
+     const previous=JSON.parse(storage?.getItem(attributionKey)||'null');
+     const age=Date.now()-previous?.savedAt;
+     if(age>=0&&age<attributionTtl){
+      const cached=new URLSearchParams(previous.params);
+      for(const key of campaignFields){
+       const value=cached.get(key);
+       if(campaignValue(key,value))safe.searchParams.set(key,value);
+      }
+     }
+    }else{
+     storage?.removeItem(attributionKey);
     }
-   }
+   }catch{}
    return safe.href;
   }catch{return '';}
  }
