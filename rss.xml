@@ -5,7 +5,69 @@
     <link>https://recovery.haeram-law.com/guide/index.html</link>
     <description>개인회생·개인파산의 절차, 비용 및 준비사항을 정리한 해람법무사 가이드입니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:48:34 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:48:16 +0900</lastBuildDate>
+    <item>
+      <title>개인회생 신청자격과 준비서류</title>
+      <link>https://recovery.haeram-law.com/guide/recovery-eligibility.html</link>
+      <guid>https://recovery.haeram-law.com/guide/recovery-eligibility.html</guid>
+      <pubDate>Sat, 05 Dec 2026 14:48:16 +0900</pubDate>
+      <description>&lt;header class="article-title"&gt;
+      &lt;p class="guide-tag"&gt;신청 준비&lt;/p&gt;
+      &lt;p class="article-lead"&gt;개인회생을 알아볼 때 먼저 확인할 것은 세 가지입니다. 앞으로도 소득을 얻을 수 있는지, 지금 채무를 제때 갚기 어렵거나 그런 상황이 예상되는지, 채무가 법에서 정한 한도 안인지입니다. 서류를 전부 발급받기 전에 소득·채무·재산을 나눠 적으면 무엇부터 확인할지 보입니다.&lt;/p&gt;
+      &lt;p class="guide-byline"&gt;법령과 법원 안내 확인 &lt;time datetime="2026-12-05"&gt;2026년 12월 5일&lt;/time&gt;&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;section id="eligibility"&gt;
+      &lt;h2&gt;개인회생을 신청할 때 보는 조건&lt;/h2&gt;
+      &lt;table class="guide-figures"&gt;
+        &lt;caption&gt;채무자회생법 제579조 기준&lt;/caption&gt;
+        &lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;확인 항목&lt;/th&gt;&lt;th scope="col"&gt;무엇을 확인하나요?&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+        &lt;tbody&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;소득&lt;/th&gt;&lt;td&gt;급여·연금처럼 정기적이고 확실한 소득, 또는 사업·임대처럼 앞으로 계속되거나 반복될 소득을 얻을 가능성이 있는지 봅니다.&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;상환 상태&lt;/th&gt;&lt;td&gt;채무를 일반적·계속적으로 갚기 어려운 상태이거나 그럴 염려가 있는지 봅니다.&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;채무 한도&lt;/th&gt;&lt;td&gt;신청 당시 담보부 개인회생채권은 15억 원 이하, 그 밖의 개인회생채권은 10억 원 이하여야 합니다. 두 유형을 나누어 확인합니다.&lt;/td&gt;&lt;/tr&gt;
+        &lt;/tbody&gt;
+      &lt;/table&gt;
+      &lt;p&gt;채무자회생법은 이미 채무를 갚기 어려운 상황뿐 아니라 그럴 염려가 있는 경우도 규정합니다. 제579조에는 ‘연체 며칠 이상’이라는 신청 조건이 따로 정해져 있지 않습니다.&lt;/p&gt;
+      &lt;p&gt;신청일 전 5년 이내에 개인회생이나 파산에서 면책을 받은 사실은 법원이 신청을 기각할 수 있는 사유 중 하나입니다. 면책을 받은 적이 있다면 당시 결정문을 찾아 날짜를 확인해 두세요.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section id="documents"&gt;
+      &lt;h2&gt;개인회생 준비서류는 어디서부터 모으나요?&lt;/h2&gt;
+      &lt;table class="guide-figures"&gt;
+        &lt;caption&gt;법원 제출 서류를 작성하는 데 도움이 되는 자료 예시&lt;/caption&gt;
+        &lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;항목&lt;/th&gt;&lt;th scope="col"&gt;먼저 살펴볼 자료&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+        &lt;tbody&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;직장인 소득&lt;/th&gt;&lt;td&gt;근로소득 원천징수영수증, 급여명세서, 급여가 들어온 통장 내역, 재직증명서&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;자영업자 소득&lt;/th&gt;&lt;td&gt;소득금액증명, 사업자등록 관련 자료, 매출을 받은 내역과 임차료 등 사업에 쓴 비용 자료&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;채무&lt;/th&gt;&lt;td&gt;채권자별 부채증명서나 잔액자료, 담보 대출 내역, 해당하는 경우 카드 이용대금과 세금 체납 자료&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;재산&lt;/th&gt;&lt;td&gt;예금 잔액, 임대차계약서, 자동차·부동산 보유 자료, 보험 해약환급금 자료&lt;/td&gt;&lt;/tr&gt;
+        &lt;/tbody&gt;
+      &lt;/table&gt;
+      &lt;p&gt;법원에는 개시신청서와 함께 채권자목록, 재산목록, 수입·지출 목록, 소득을 증명하는 자료, 진술서 등을 제출합니다. 신청 전 10년 이내 회생·파산 등의 신청 이력이 있다면 해당 서류도 필요합니다. 위 표의 자료가 모든 사건에 공통으로 필요한 것은 아니므로 발급 대상과 거래내역 기간은 관할 법원 안내를 확인하세요.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section class="article-checklist" id="bank-records" aria-labelledby="checklist-title"&gt;
+      &lt;h2 id="checklist-title"&gt;은행 앱에서 먼저 구분할 세 가지 숫자&lt;/h2&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;strong&gt;대출 잔액과 한도.&lt;/strong&gt; 마이너스통장 화면의 한도와 실제 사용액은 다른 숫자입니다. 어느 날짜 기준인지 함께 적어 두세요.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;통장 입금과 매출.&lt;/strong&gt; 계좌 이체나 대출 입금이 섞여 있으면 통장에 들어온 돈을 모두 급여나 매출로 볼 수 없습니다.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;월 납부액과 남은 채무.&lt;/strong&gt; 이번 달 갚을 돈과 대출의 남은 금액을 나눠 적으세요. 카드도 이번 달 청구액과 남아 있는 할부 잔액을 구분합니다.&lt;/li&gt;
+      &lt;/ul&gt;
+    &lt;/section&gt;
+    &lt;section id="income-type"&gt;
+      &lt;h2&gt;아르바이트·프리랜서처럼 소득이 일정하지 않다면?&lt;/h2&gt;
+      &lt;p&gt;직업 이름만으로 신청 가능 여부를 판단하지 않습니다. 소득이 실제로 들어오는지, 앞으로도 계속되거나 반복될 가능성을 자료로 설명할 수 있는지가 중요합니다. 최근 입금 내역과 함께 근로·용역 계약서, 정산서를 살펴보면 일회성 입금과 반복해서 받은 보수를 구분하기 좋습니다.&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;section class="article-sources" aria-labelledby="sources-title"&gt;
+      &lt;h2 id="sources-title"&gt;공식 안내와 양식&lt;/h2&gt;
+      &lt;ul&gt;
+        &lt;li&gt;&lt;a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;amp;lsJoLnkSeq=1031853421"&gt;채무자회생법 제579조 · 소득과 채무 기준 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;amp;lsJoLnkSeq=1028276157"&gt;채무자회생법 제589조 · 신청서와 첨부 서류 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;amp;lsJoLnkSeq=1026939249"&gt;채무자회생법 제595조 · 개시신청 기각 사유 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://swb.scourt.go.kr/rel/guide/personal_r/index.jsp"&gt;법원 개인회생절차·신청서 작성 안내 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://ecfs.scourt.go.kr/psp/index.on?m=PSP720M24"&gt;대한민국 법원 전자소송포털 · 개인회생 양식 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+      &lt;/ul&gt;
+      &lt;p&gt;이 글은 일반적인 신청 준비 안내입니다. 구체적인 제출 서류와 신청 결과는 사건별 사정과 법원 판단에 따라 달라질 수 있습니다.&lt;/p&gt;
+    &lt;/section&gt;</description>
+    </item>
     <item>
       <title>마이너스통장 한도 3,000만 원, 800만 원만 썼다면 내 빚은 얼마일까요?</title>
       <link>https://recovery.haeram-law.com/guide/overdraft-limit-and-balance.html</link>
@@ -248,38 +310,54 @@
       <pubDate>Wed, 02 Dec 2026 22:30:38 +0900</pubDate>
     </item>
     <item>
-      <title>개인회생 비용, 어디에 얼마나 내나요?</title>
+      <title>개인회생 비용과 법무사 보수</title>
       <link>https://recovery.haeram-law.com/guide/recovery-cost.html</link>
       <guid>https://recovery.haeram-law.com/guide/recovery-cost.html</guid>
       <description>&lt;header class="article-title"&gt;
       &lt;p class="guide-tag"&gt;비용 안내&lt;/p&gt;
-      
-      &lt;p class="article-lead"&gt;개인회생 비용을 알아볼 때는 법원에 낼 돈, 사무소에 낼 돈, 변제계획에 따라 나중에 갚을 돈부터 구분해 보세요. 그래야 처음 들은 금액과 실제 부담을 비교할 수 있습니다.&lt;/p&gt;
+      &lt;p class="article-lead"&gt;개인회생을 신청할 때 법원 비용과 법무사 보수는 따로 계산합니다. 서류 발급비까지 합쳐 처음 낼 돈을 확인하고, 매달 갚을 변제금은 별도로 적어 보세요.&lt;/p&gt;
     &lt;/header&gt;
+    &lt;section aria-labelledby="cost-breakdown-title"&gt;
+      &lt;h2 id="cost-breakdown-title"&gt;개인회생 비용 한눈에 보기&lt;/h2&gt;
+      &lt;table class="guide-figures"&gt;
+        &lt;thead&gt;
+          &lt;tr&gt;&lt;th scope="col"&gt;구분&lt;/th&gt;&lt;th scope="col"&gt;포함되는 항목과 확인할 내용&lt;/th&gt;&lt;/tr&gt;
+        &lt;/thead&gt;
+        &lt;tbody&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;법원 비용&lt;/th&gt;&lt;td&gt;인지대와 송달료가 기본입니다. 외부회생위원 비용 등 추가로 낼 돈이 있는지 법원 안내를 확인하세요.&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;법무사 보수&lt;/th&gt;&lt;td&gt;신청서 작성·제출, 접수 후 보정 등 맡기는 일에 대한 보수입니다.&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;서류 발급비&lt;/th&gt;&lt;td&gt;부채증명서처럼 발급에 돈이 드는 자료가 필요한지 확인하세요.&lt;/td&gt;&lt;/tr&gt;
+          &lt;tr&gt;&lt;th scope="row"&gt;월 변제금&lt;/th&gt;&lt;td&gt;변제계획에 따라 갚는 돈입니다. 견적을 볼 때 신청 비용과 월 변제금을 각각 적어 두세요.&lt;/td&gt;&lt;/tr&gt;
+        &lt;/tbody&gt;
+      &lt;/table&gt;
+    &lt;/section&gt;
     &lt;section id="section-1"&gt;
-      &lt;h2&gt;법원 비용에는 무엇이 들어가나요?&lt;/h2&gt;
-      &lt;p&gt;신청에 드는 인지대와 법원이 서류를 보내는 데 쓰는 송달료 등이 있습니다. 채권자 수나 사건에 따라 납부액이 달라질 수 있으므로 관할 법원 안내와 사건별 고지 금액을 확인하세요. 서류를 발급하는 데 드는 비용도 필요한 경우 따로 계산합니다.&lt;/p&gt;
+      &lt;h2&gt;법원에 내는 인지대와 송달료&lt;/h2&gt;
+      &lt;p&gt;법원 안내에 따르면 종이 신청서에는 3만 원의 인지를 붙입니다. 신청할 때 내는 송달료는 기본 10회분에 채권자 1명마다 8회분이 더해집니다. 예를 들어 채권자가 세 곳이면 34회분입니다. 실제 금액은 접수 방식, 접수 당시의 송달료 단가, 법원이 요구하는 예납금에 따라 확인하세요.&lt;/p&gt;
+      &lt;p&gt;외부회생위원 비용이 발생하는 사건은 해당 금액을 추가로 냅니다. 영업소득이 있다면 본인 사건에 해당하는지 관할 법원 안내와 사건별 고지를 확인하세요. &lt;a href="https://swb.scourt.go.kr/rel/guide/personal_r/index.jsp"&gt;법원 개인회생 신청비용 안내&lt;/a&gt;&lt;/p&gt;
     &lt;/section&gt;
     &lt;section id="section-2"&gt;
-      &lt;h2&gt;법무사 보수는 견적서에서 범위를 확인하세요&lt;/h2&gt;
-      &lt;p&gt;어떤 신청 서류의 작성과 제출이 포함되는지, 추가 서류 요청이나 보정 관련 업무가 포함되는지, 부가세와 별도 실비가 어떻게 표시되는지 물어보세요. 같은 금액이라도 포함 업무가 다르면 비교하기 어렵습니다.&lt;/p&gt;
+      &lt;h2&gt;법무사 보수에 포함된 업무를 구분하세요&lt;/h2&gt;
+      &lt;p&gt;처음 신청할 때는 신청서, 채권자목록, 수입·지출 목록, 변제계획안 작성과 제출 중 어디까지 맡길지 확인하세요. 접수 뒤 법원이 보정을 요구하면 어떤 보완 작업까지 견적에 포함되는지 물어보세요. 법무사의 신청 대리 범위는 법무사법 제2조에서 확인할 수 있습니다.&lt;/p&gt;
     &lt;/section&gt;
     &lt;section id="section-3"&gt;
-      &lt;h2&gt;매달 갚는 변제금은 별도로 보세요&lt;/h2&gt;
-      &lt;p&gt;월 변제금은 변제계획에서 다루는 항목입니다. 소득, 생계비와 재산 등 사건의 사정을 토대로 달라질 수 있습니다. 견적에 적힌 비용과 월 변제금의 산정 전제를 각각 물어보면 혼동을 줄일 수 있습니다.&lt;/p&gt;
+      &lt;h2&gt;매달 갚는 월 변제금은 어떻게 비교하나요?&lt;/h2&gt;
+      &lt;p&gt;월 변제금은 소득, 생계비, 재산 등 사건의 사정에 따라 달라질 수 있습니다. 월 변제금 안내를 받았다면 어떤 소득과 생계비를 기준으로 계산했는지 확인하세요. &lt;a href="https://recovery.haeram-law.com/guide/loan-payment-and-recovery.html"&gt;대출 월 납입액과 개인회생 월 변제금의 차이&lt;/a&gt;도 함께 볼 수 있습니다.&lt;/p&gt;
     &lt;/section&gt;
     &lt;section class="article-checklist" aria-labelledby="checklist-title"&gt;
-      &lt;h2 id="checklist-title"&gt;견적을 받을 때 물어볼 세 가지&lt;/h2&gt;
+      &lt;h2 id="checklist-title"&gt;견적서를 받으면 확인할 네 가지&lt;/h2&gt;
       &lt;ul&gt;
-        &lt;li&gt;법원 비용과 보수가 각각 얼마인지&lt;/li&gt;
-        &lt;li&gt;견적에 포함된 업무와 별도 실비는 무엇인지&lt;/li&gt;
-        &lt;li&gt;언제 납부하는지, 금액이 달라지는 경우는 무엇인지&lt;/li&gt;
+        &lt;li&gt;법원 비용은 항목별로 얼마이며 언제 내나요?&lt;/li&gt;
+        &lt;li&gt;법무사 보수에 부가가치세가 포함돼 있나요?&lt;/li&gt;
+        &lt;li&gt;신청 서류 작성·제출과 접수 후 보정 중 어디까지 포함되나요?&lt;/li&gt;
+        &lt;li&gt;부채증명서 등 자료 발급을 누가 맡고, 추가 실비는 어떤 경우에 생기나요?&lt;/li&gt;
       &lt;/ul&gt;
     &lt;/section&gt;
     &lt;section class="article-sources" aria-labelledby="sources-title"&gt;
       &lt;h2 id="sources-title"&gt;공식 안내 자료&lt;/h2&gt;
       &lt;ul&gt;
         &lt;li&gt;&lt;a href="https://swb.scourt.go.kr/rel/guide/personal_r/index.jsp"&gt;법원 개인회생절차 안내 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+        &lt;li&gt;&lt;a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=000200&amp;amp;lsNm=%EB%B2%95%EB%AC%B4%EC%82%AC%EB%B2%95&amp;amp;mode=11"&gt;법무사법 제2조 업무 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
         &lt;li&gt;&lt;a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=001900&amp;amp;lsClsCd=L&amp;amp;lsNm=%EB%B2%95%EB%AC%B4%EC%82%AC%EB%B2%95&amp;amp;mode=11"&gt;법무사법 제19조 보수 &lt;span aria-hidden="true"&gt;↗&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
       &lt;/ul&gt;
       &lt;p&gt;이 글은 일반적인 안내입니다. 구체적인 신청 요건과 결과는 개별 사정과 법원 판단에 따라 달라집니다.&lt;/p&gt;
