@@ -13,13 +13,19 @@ var HaeramRepayment = (() => {
     const won=Math.round(Number(value.replace(/,/g,''))*10000);
     return Number.isSafeInteger(won)?won:null;
   }
-  function calculate(input,currentYear){
+  // The original intake contract and backend use the 2026 basis.
+  const nextMedian=Object.freeze([0,2736042,4480645,5718091,6929885,8063019,9129201]);
+  function calculate(input,currentYear){return evaluate(input,currentYear,false);}
+  function preview(input,currentYear){return evaluate(input,currentYear,true);}
+  function evaluate(input,currentYear,independent){
     const {monthlyNet,debt,people}=input;
     if(!Number.isSafeInteger(monthlyNet)||monthlyNet<0||monthlyNet>100000000||!Number.isSafeInteger(debt)||debt<=0||debt>10000000000||!Number.isInteger(people)||people<1||people>6)return {status:'invalid'};
     const base={basisYear:YEAR,version:VERSION,months:MONTHS,monthlyNet,debt,people};
-    if(currentYear!==YEAR)return {...base,status:'stale'};
+    const useNext=independent&&currentYear===2027;
+    if(currentYear!==YEAR&&!useNext)return {...base,status:'stale'};
+    if(useNext){base.basisYear=2027;base.version='preview-2027';}
     if(debt>1000000000)return {...base,status:'scope-review'};
-    const living=Math.round(median[people]*.6),available=Math.max(0,monthlyNet-living);
+    const living=Math.round((useNext?nextMedian:median)[people]*.6),available=Math.max(0,monthlyNet-living);
     const values={...base,living,available};
     if(available===0)return {...values,status:'living-review'};
     if(available*MONTHS>=debt)return {...values,status:'full-repayment-review'};
@@ -50,6 +56,6 @@ var HaeramRepayment = (() => {
     lines.push('2026 기본생계비 60%·36개월 가정. 재산·우선채무·추가생계비·이자 미반영. 실제 변제금은 상담 및 법원 심사로 달라질 수 있음.');
     return lines.join('\n');
   }
-  return Object.freeze({YEAR,MONTHS,VERSION,contactTimes,parseManwon,calculate,guidance,displayAmount,note});
+  return Object.freeze({YEAR,MONTHS,VERSION,contactTimes,parseManwon,calculate,preview,guidance,displayAmount,note});
 })();
 if(typeof module!=='undefined'&&module.exports)module.exports=HaeramRepayment;

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인회생 월 변제금 계산기 | 2026·2027년 생계비 기준 | 해람법무사</title>
+<meta name="description" content="세후 월소득과 무담보 채무, 생계비 적용 인원을 넣어 월 변제금을 가늠해 보세요. 연락처 없이 2026년과 2027년 기준을 비교하고 계산 과정을 확인할 수 있습니다."><meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://recovery.haeram-law.com/guide/repayment-calculator.html"><link rel="icon" href="../favicon.png">
+<meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="해람법무사">
+<meta property="og:title" content="개인회생 월 변제금 계산기 | 2026·2027년 생계비 기준 | 해람법무사"><meta property="og:description" content="세후 월소득과 무담보 채무, 생계비 적용 인원을 넣어 월 변제금을 가늠해 보세요. 연락처 없이 2026년과 2027년 기준을 비교하고 계산 과정을 확인할 수 있습니다.">
+<meta property="og:url" content="https://recovery.haeram-law.com/guide/repayment-calculator.html"><meta property="og:image" content="https://recovery.haeram-law.com/assets/haeram-social-v1.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "url": "https://recovery.haeram-law.com/guide/repayment-calculator.html", "name": "개인회생 월 변제금 계산기", "description": "세후 월소득과 무담보 채무, 생계비 적용 인원을 넣어 월 변제금을 가늠해 보세요. 연락처 없이 2026년과 2027년 기준을 비교하고 계산 과정을 확인할 수 있습니다.", "inLanguage": "ko-KR", "dateModified": "2026-12-15", "isPartOf": {"@type": "WebSite", "url": "https://recovery.haeram-law.com/", "name": "해람법무사"}, "publisher": {"@type": "Organization", "name": "해람법무사 사무소", "url": "https://recovery.haeram-law.com/"}, "mainEntity": {"@type": "WebApplication", "name": "개인회생 월 변제금 계산기", "url": "https://recovery.haeram-law.com/guide/repayment-calculator.html", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "해람법무사", "item": "https://recovery.haeram-law.com/"}, {"@type": "ListItem", "position": 2, "name": "개인회생 월 변제금 계산기", "item": "https://recovery.haeram-law.com/guide/repayment-calculator.html"}]}]}</script>
+<link rel="stylesheet" href="calculation.css?v=20261215a"><script id="analytics-config" type="application/json">{"gtmId":"GTM-5P3PQH73","measurementId":"G-8B0KS1LXJL","schema":"haeram-journey-v1"}</script>
+<script src="../amount-input.js?v=20261215a" defer></script><script src="../repayment-core.js?v=20261215a" defer></script><script src="../analytics.js?v=20261215a" defer></script><script src="calculation.js?v=20261215a" defer></script>
+</head><body>
+<header><nav class="shell" aria-label="주요 메뉴"><a href="../"><img src="../assets/official-logo.png" width="395" height="75" alt="해람법무사 홈"></a><a href="index.html">회생·파산 가이드 ↗</a></nav></header>
+<main><div class="top"><div class="shell"><p class="eyebrow">개인회생 · 월 납부액</p>
+<h1>개인회생 월 변제금 <span>계산기</span></h1><p class="intro">월평균 세후 소득에서 기본 생계비를 빼면 매달 얼마가 남을까요? 연락처 없이 36개월 기준의 참고 금액을 계산해 보세요.</p>
+<noscript>계산하려면 자바스크립트를 켜 주세요. 아래 설명과 계산 예시는 바로 읽을 수 있습니다.</noscript>
+<div class="work"><div class="fields" role="group" aria-label="개인회생 월 변제금 계산기"><div><label for="income">월평균 세후 소득</label><div class="money"><input type="text" autocomplete="off" inputmode="decimal" id="income" maxlength="23" placeholder="예) 280" aria-describedby="income-help" aria-label="월평균 세후 소득 만원"><span>만 원</span></div><small id="income-help"></small></div><div><label for="debt">담보 없는 남은 원금</label><div class="money"><input type="text" autocomplete="off" inputmode="decimal" id="debt" maxlength="23" placeholder="예) 7,000" aria-describedby="debt-help" aria-label="담보 없는 남은 원금 만원"><span>만 원</span></div><small id="debt-help"></small></div><div class="pair"><div><label for="people">생계비 적용 인원</label><select id="people"><option value="1">1명 (본인 포함)</option><option value="2">2명 (본인 포함)</option><option value="3">3명 (본인 포함)</option><option value="4">4명 (본인 포함)</option><option value="5">5명 (본인 포함)</option><option value="6">6명 (본인 포함)</option></select></div><div><label for="year">기준 연도</label><select id="year"><option value="">선택</option><option value="2026">2026년</option><option value="2027">2027년</option></select></div></div>
+<p role="alert" id="error"></p><div class="actions"><button type="button" class="primary" id="run">월 변제금 계산하기</button><button type="button" id="reset">다시 입력</button></div>
+<p class="hint">이 화면에서 입력한 금액과 인원은 계산에만 쓰며 서버로 보내지 않습니다.</p></div>
+<div class="out"><div role="status" aria-live="polite" aria-atomic="true"><p id="kicker" class="kicker">월 변제금 미리보기</p><strong id="value"></strong><p id="explain"></p><p id="math"></p></div><a href="#example">월급 280만 원 사례 보기 ↓</a></div></div>
+<p class="hint note">집·차 담보대출은 제외하세요. 부양가족 인정 여부와 재산, 추가 생계비에 따라 실제 변제금은 달라집니다.</p></div></div>
+<div class="read" id="example"><section>
+<p class="eyebrow">해람법무사 · 변제금 안내</p>
+<h2>월급이 280만 원이면 매달 얼마나 남을까요?</h2>
+<p>은행 앱에 찍힌 이번 달 대출 납입액부터 빼셨나요? 이 계산에서는 먼저 매달 실제로 받는 소득과 생활에 필요한 돈을 나눠 봅니다. 은행에 갚는 금액은 세후 소득에서 또 빼지 마세요.</p>
+<div class="example"><strong>가상 사례 · 2026년, 본인 1명, 무담보 원금 7,000만 원</strong>세후 월소득 280만 원에서 1인 기준 중위소득의 60%인 1,538,543원을 빼면 월 1,261,457원이 남습니다. 이 금액으로 36개월을 계산하면 45,412,452원입니다. 재산과 이자 등은 반영하기 전입니다.</div>
+<p>같은 소득으로 2인 생계비가 인정된다고 가정하면 월 280,425원이 남습니다. 같이 사는 사람이 모두 부양가족으로 인정되는 것은 아니어서, 먼저 실제로 누구의 생활비를 부담하는지 확인해 주세요.</p>
+<a href="loan-payment-and-recovery.html">은행 상환액과 개인회생 변제금의 차이 읽기 →</a>
+</section>
+<section><p class="eyebrow">계산 결과 읽기</p><h2>같은 월급인데 결과가 달라지는 이유</h2>
+<details><summary>보증금이나 자동차가 있으면 어떻게 되나요?</summary><p>이 계산은 월소득을 중심으로 합니다. 재산을 처분했을 때 채권자에게 돌아갈 금액도 검토해야 하므로 보증금이나 자동차의 가치와 담보 내역에 따라 실제 계획이 달라질 수 있습니다. <a href="car-and-deposit.html">재산 확인 순서</a></p></details>
+<details><summary>월급이 일정하지 않으면 무엇을 넣을까요?</summary><p>급여명세서나 통장 입금 내역을 여러 달 모아 일시적인 입금과 반복되는 소득을 나눠 보세요. 사업자는 매출과 필요한 영업비용을 따로 확인해야 합니다. <a href="self-employed-debt.html">자영업자의 소득 정리</a></p></details>
+<details><summary>계산한 금액을 36개월 내면 끝인가요?</summary><p>36개월은 비교를 위한 가정입니다. 생계비, 재산, 우선 갚을 채무, 이자, 법원의 심사에 따라 월 변제금과 기간이 달라집니다. 이 결과로 신청 자격이나 면책을 판단할 수 없습니다. <a href="recovery-eligibility.html">신청 전에 확인할 항목</a></p></details>
+<div class="more"><a href="https://www.youtube.com/watch?v=IfhWV79XJvY" rel="noopener noreferrer" target="_blank">해람법무사 영상 · 회생과 파산을 나누는 기준 ↗</a></div></section>
+<section><p class="eyebrow">계산 근거 · 2026년 12월 15일 확인</p><h2>어떤 기준을 적용했나요?</h2>
+<p>선택한 연도의 인원별 기준 중위소득에 60%를 곱해 원 단위로 반올림했습니다. 2027년을 고르면 2027년 기준의 모의 계산입니다. 추가 주거비와 의료비, 피부양자 인정 여부 등 개별 사정은 반영하지 않았습니다.</p>
+<div class="links"><a href="https://www.mohw.go.kr/menu.es?mid=a10708010900">보건복지부 · 연도별 기준 중위소득</a>
+<a href="https://www.law.go.kr/admRulLsInfoP.do?admRulId=2111855&amp;efYd=0">대법원 · 개인회생사건 처리지침</a>
+<a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1032273697">채무자회생법 제579조 · 가용소득</a>
+<a href="https://www.law.go.kr/법령/채무자회생및파산에관한법률/제614조">채무자회생법 제614조 · 변제계획의 인가요건</a></div></section>
+<aside class="end"><div>계산에 빠진 재산이나 생활비가 있다면<br>해람법무사와 함께 살펴보세요.</div><a href="../#start">상담 안내 보기 →</a></aside>
+</div></main>
+<footer><div class="shell"><a href="../">해람법무사 사무소</a><a href="../analytics-privacy.html">이용정보 분석 안내</a>자료 확인 2026. 12. 15.</div></footer>
+</body></html>

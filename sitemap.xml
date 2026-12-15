@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://recovery.haeram-law.com/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <image:image>
       <image:loc>https://recovery.haeram-law.com/assets/office-consultation.jpg</image:loc>
     </image:image>
@@ -12,15 +12,15 @@
   </url>
   <url>
     <loc>https://recovery.haeram-law.com/guide/index.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://recovery.haeram-law.com/guide/recovery-eligibility.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://recovery.haeram-law.com/guide/recovery-cost.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://recovery.haeram-law.com/guide/recovery-or-bankruptcy.html</loc>
@@ -53,7 +53,7 @@
   </url>
   <url>
     <loc>https://recovery.haeram-law.com/guide/loan-payment-and-recovery.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://recovery.haeram-law.com/guide/overdraft-limit-and-balance.html</loc>
@@ -67,4 +67,5 @@
     <loc>https://recovery.haeram-law.com/guide/incheon-first-consultation-bank-records.html</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
+  <url><loc>https://recovery.haeram-law.com/guide/repayment-calculator.html</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>

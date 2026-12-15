@@ -15,7 +15,8 @@
  ]);
  const googleCampaigns=new Set(['haeram_recovery_google_exact','haeram_recovery_discover']);
  const campaignFields=['utm_source','utm_medium','utm_campaign','utm_id','utm_content','utm_term','utm_source_platform'];
- const campaignValue=(key,value)=>key==='utm_term'
+ const approvedSources=new Set(['chatgpt.com','chat.openai.com','gemini.google.com','perplexity.ai','www.perplexity.ai','claude.ai','copilot.microsoft.com']);
+ const campaignValue=(key,value)=>key==='utm_source'&&approvedSources.has(value)?true:key==='utm_term'
   ?terms.has(value)
   :/^[a-z][a-z0-9_-]{0,99}$/i.test(value||'');
  const attributionKey='haeram.analytics.ad-context.v1';
@@ -66,7 +67,7 @@
    const url=new URL(raw);
    if(!/^https?:$/.test(url.protocol))return '';
    const safe=new URL(url.origin+url.pathname);
-   if(!keepCampaign)return safe.href;
+   if(!keepCampaign)return url.origin===env.location.origin?safe.href:url.origin+'/';
    const params=campaignParams(url.searchParams);
    const serialized=params.toString();
    safe.search=serialized;
@@ -112,6 +113,7 @@
   if(placements.has(params?.cta_location))out.cta_location=params.cta_location;
   if(Number.isInteger(params?.step_index)&&params.step_index>=1&&params.step_index<=3)out.step_index=params.step_index;
   if(errors.has(params?.error_type))out.error_type=params.error_type;
+  if(params?.content_type==='calculator'&&params.item_id==='repayment_result'){out.content_type='calculator';out.item_id='repayment_result';}
   if(params?.content_type==='video'&&/^[A-Za-z0-9_-]{11}$/.test(params.item_id||'')){out.content_type='video';out.item_id=params.item_id;}
   if(params?.content_type==='faq'&&/^faq_\d{1,2}$/.test(params.item_id||'')){out.content_type='faq';out.item_id=params.item_id;}
   if(event==='generate_lead')out.method='phone_request';
@@ -119,6 +121,7 @@
   return push(out);
  }
  const api=Object.freeze({
+  repaymentPreview(){emit('select_content',{content_type:'calculator',item_id:'repayment_result'});},
   startForm(){if(formStarted)return;formStarted=true;emit('form_start');},
   step(step){if(!Number.isInteger(step)||step<1||step>3||seenSteps.has(step))return;seenSteps.add(step);emit('form_step_view',{step_index:step});},
   validation(type){if(errors.has(type))emit('form_validation_error',{error_type:type});},
