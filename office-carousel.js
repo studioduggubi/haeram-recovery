@@ -12,7 +12,6 @@
     const item = slide.cloneNode(true);
     item.setAttribute('aria-hidden', 'true');
     item.dataset.clone = 'true';
-    item.querySelector('img').alt = '';
     return item;
   };
   track.prepend(clone(slides[total - 1]));
