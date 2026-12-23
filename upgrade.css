@@ -1,0 +1,130 @@
+/* 해람법무사 개인회생 · 개인파산 */
+:root {
+  --forest:#123d34; --ink:#182f29; --paper:#fffefa; --cream:#f5f1e8;
+  --muted:#435b52; --gold:#805b2e; --brown:#825b2b; --sage:#edf3ee;
+  --line:#d0d9cf; --serif:"Noto Serif KR","AppleMyungjo","Batang",serif;
+}
+body.visual-version {color:var(--ink);background:var(--paper)}
+body .site-header {background:#fffefbf7;border-bottom:1px solid #193d331c}
+body .desktop-nav a {font-weight:600;color:var(--ink)}
+body .desktop-nav a:hover,body .mobile-nav a:hover {color:var(--gold)}
+body .site-header .header-contact {color:var(--forest);background:#eff4ed;border-color:#acbfae;border-radius:6px}
+body .site-header .header-contact:hover {background:var(--forest);color:white}
+body.visual-version #home {background:var(--cream)}
+body.visual-version #home .eyebrow {font-weight:700;letter-spacing:.035em;color:var(--gold)}
+#home .gold-dot {border-radius:0;width:20px;height:2px;background:#956b35}
+body.visual-version #home .hero-copy h1, body.visual-version #home .hero-copy h1 em {
+  font-family:var(--serif);font-weight:700;letter-spacing:-.052em;color:var(--forest)
+}
+body.visual-version #home .hero-copy h1 em {color:var(--brown);font-weight:600}
+body.visual-version #home .hero-desc {color:#344b42;font-weight:500;letter-spacing:-.033em}
+#home .hero-topic-chips>span {background:#fffcf5;border:1px solid #cfcbbc;color:#3a5045;font-weight:600}
+#home .button-dark, body.visual-version .mobile-contact-bar .booking-link {background:var(--forest);color:#fff;border-color:var(--forest)}
+#home .button-dark {border-radius:6px}
+#home .button-dark:hover,body.visual-version .mobile-contact-bar .booking-link:hover {background:#22594b}
+#home .button-dark span {color:#f5d4a2}
+#home .text-link,#home .quiet-note a {color:var(--forest);font-weight:650}
+#home .quiet-note a {font-size:14px;text-decoration-color:#708a7d!important}
+body.visual-version #home .phone-estimate {
+  color:white;background:var(--forest);border:0;border-radius:6px;padding:0 16px;
+  font-weight:650;min-height:42px;letter-spacing:-.025em
+}
+body.visual-version #home .portrait-label {
+  background:#123d34f7;border:0;border-left:3px solid #c59c62;border-radius:0 5px 5px 0;
+  color:#fff;box-shadow:0 9px 30px #0b281e24
+}
+body.visual-version #home .portrait-label span {color:#f5d4a2}
+body.visual-version #home .portrait-label strong {color:#fff}
+body.visual-version #home .portrait-label small {color:#f4f1e9}
+#home .hero-companion {background:#fffefaed;color:var(--forest)}
+body.visual-version .mobile-contact-bar {background:#fffefbfa;box-shadow:0 -5px 20px #102f280d}
+body.visual-version .mobile-contact-bar a {border-radius:6px}
+body.visual-version .mobile-contact-bar #dock-start {background:#efe9dc;color:var(--ink)}
+#solutions,#youtube {background:var(--sage)}
+#about,#faq {background:var(--paper)}
+#process {background:var(--cream)}
+body.visual-version main :is(#solutions,#about,#process,#youtube,#faq) h2 {color:var(--forest);letter-spacing:-.045em}
+body.visual-version main h2 .serif-accent {color:var(--brown);font-weight:600}
+body.visual-version main :is(#solutions,#about,#process,#youtube,#faq) .eyebrow {color:var(--gold);letter-spacing:.04em}
+#solutions .solution-card,#youtube .youtube-feature,#youtube .youtube-choice,#process .cost-disclosure {
+  border:1px solid #ccd7cc;background:var(--paper);border-radius:10px
+}
+#solutions .solution-body h3, #solutions .solution-details summary, #solutions .text-link, #process .cost-summary, #faq .faq-list summary {color:var(--forest)}
+#solutions .solution-body p,#about .about-intro,#about .credential-detail,#faq .faq-list p,
+#process .section-footnote,#faq .section-footnote {color:#40564c}
+#solutions .solution-details summary {font-weight:650}
+#solutions .wrap>.solution-grid+p {font-size:15px;line-height:1.95;color:#44594e;margin:18px 0 0;text-wrap:pretty}
+#solutions .wrap>p .text-link {font-size:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#869f92}
+#solutions .section-next {color:var(--forest)}
+#start {background:#123d34}
+#start .intake-intro h2 {color:#fffefa}
+#start .intake-intro .eyebrow,#start .intake-booking-link {color:#f3d7ab}
+#start .intake-intro p:not(.eyebrow),#start .intake-note {color:#e3eee6}
+#start .intake-widget {background:var(--paper);color:var(--ink);border-radius:12px}
+#start .intake-widget h3 {color:var(--forest)}
+#start .intake-widget :is(.intake-top,.desc) {color:#4b5c51}
+#start .intake-widget .reassure {background:var(--sage);color:#304c41}
+#start .intake-widget .choice {color:#1c382f;background:#fffefa;border-color:#bccabe;border-radius:7px;font-weight:550}
+#start .intake-widget .choice:is(:hover,:focus-visible,[aria-pressed=true],.selected,.active),
+#start .intake-widget :is(.primary,.calculate-button) {background:var(--forest);color:white;border-color:var(--forest)}
+#start .intake-widget .back {color:var(--forest)}
+#youtube .youtube-choice.is-active {border-color:var(--forest);box-shadow:inset 3px 0 var(--forest)}
+#youtube .youtube-choice-topic,#youtube .video-topic {color:var(--gold)}
+#youtube .youtube-choice-copy strong {color:var(--forest);white-space:normal;overflow-wrap:anywhere}
+#youtube :is(.youtube-feature-screen,.youtube-playlist-screen,.youtube-playlist,.youtube-choice,.youtube-choice-copy) {min-width:0;max-width:100%}
+#youtube .youtube-choice {width:100%}
+#faq .faq-list details[open] summary {color:var(--gold)}
+#contact .contact-actions a {border-radius:6px}
+body :is(button,summary,a,input,select,textarea):focus-visible {outline:3px solid #b4803a;outline-offset:3px}
+@media(min-width:801px) {
+ body.visual-version #home .hero-copy h1 {line-height:1.36}
+ #home .hero-copy .hero-desc {font-size:clamp(16px,1.36vw,19px);line-height:1.78}
+ #home .hero-topic-chips>span {font-size:13px}
+ #home .quiet-note {margin-top:19px}
+}
+@media(min-width:801px) and (max-width:1060px){
+ #youtube .youtube-layout {grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px}
+ #youtube .youtube-playlist {grid-template-columns:minmax(0,1fr)}
+ #youtube .youtube-choice {grid-template-columns:76px minmax(0,1fr);gap:9px;padding:8px}
+ #youtube .youtube-choice .youtube-thumb {max-width:100%}
+}
+@media(max-width:800px){
+ #solutions .wrap>.solution-grid+p {font-size:14px;line-height:1.9;margin-top:14px}
+ #solutions .wrap>p .text-link {display:inline}
+ body.visual-version #home .hero-desc {font-size:clamp(13px,3.52vw,16px);line-height:1.65}
+ body.visual-version #home .phone-estimate {margin-top:11px}
+}
+@media(max-width:800px) and (min-height:501px) and (max-height:765px){
+ body.visual-version #home .portrait-label {top:clamp(102px,calc(100svh - 450px),248px)}
+}
+#process #cost {padding-inline:clamp(14px,2.2vw,24px)}
+#contact {background:#e3ece4}
+#contact .contact-actions .contact-booking {background:var(--forest)}
+#contact .contact-actions .contact-booking:hover {background:#22594b}
+#contact .contact-actions .contact-booking::after {color:#f4d8a6}
+#solutions .solution-details summary,#faq .faq-list summary,#cost summary {padding-right:6px}
+@media(min-width:801px) and (max-width:1060px){
+ .site-header .header-inner {width:calc(100% - 48px);gap:16px}
+ .site-header .desktop-nav {gap:clamp(11px,1.65vw,17px)}
+ .site-header .desktop-nav a,.site-header .header-contact {font-size:13px;white-space:nowrap}
+ .site-header .header-contact {padding-inline:13px;gap:9px}
+ .site-header .header-inner .brand img {width:clamp(141px,17vw,163px)}
+}
+#contact .contact-heading .eyebrow,#contact .eyebrow {color:#735025}
+#start .intake-alternatives a {color:#294b3f}
+#youtube .youtube-poster {grid-template: minmax(0,1fr) / minmax(0,1fr);overflow:hidden}
+#youtube .youtube-poster img {min-width:0;min-height:0;display:block;pointer-events:none}
+#youtube .youtube-player {overflow:hidden}
+@media(max-width:800px) and (max-height:700px) {
+ #youtube .youtube-feature-caption {display:block}
+ #youtube .youtube-choice.is-active {display:grid}
+}
+@media(max-width:800px) {
+ #home .hero-grid {min-height:min(960px,calc(100svh - 64px))}
+ #home .hero-visual {flex-grow:1}
+}
+
+#solutions .solution-details summary>span,#process #cost summary>span,#faq summary>span {
+  display:inline-grid;place-items:center;width:22px;height:22px;flex:none;line-height:1;
+  color:#6b572f;transform-origin:center
+}
