@@ -152,7 +152,22 @@
     if(node.matches('a[href^="tel:"]'))emit('click_to_call',{cta_location:placement(node)});
     if(node.matches('a[href]')){
      const url=new URL(node.href,env.location.href);
-     if(url.hostname==='map.naver.com'&&url.pathname.includes('/entry/place/2000521595'))emit('naver_booking_click',{cta_location:placement(node)});
+     if(url.hostname==='map.naver.com'){
+      const place=url.pathname.replace(/\/$/,'')==='/p/entry/place/2000521595';
+      const booking=place&&/^\/booking(?:[/?]|$)/.test(url.searchParams.get('placePath')||'');
+      if(booking)emit('naver_booking_click',{cta_location:placement(node)});
+      else if((place||decodeURIComponent(url.pathname).replace(/\/$/,'')==='/p/search/해람법무사')&&
+              /^G-[A-Z0-9]+$/.test(config.measurementId||'')&&
+              !env.navigator?.globalPrivacyControl&&env.navigator?.doNotTrack!=='1'){
+       // Use the existing Google tag through its queue. Do not add a second config or send the outbound URL.
+       const send=function(){push(arguments);};
+       const params={send_to:config.measurementId,cta_location:placement(node),
+        page_location:context.analytics_page_location,page_referrer:context.analytics_page_referrer,
+        allow_google_signals:false,allow_ad_personalization_signals:false};
+       if(debug)params.debug_mode=true;
+       send('event','naver_map_click',params);
+      }
+     }
     }
     if(node.matches('.youtube-choice[data-video-id]')){
      const id=node.dataset.videoId,key='video_'+id;
