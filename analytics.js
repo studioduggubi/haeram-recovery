@@ -142,7 +142,8 @@
  if(doc){
   const placement=node=>{
    if(node.closest('.mobile-contact-bar'))return 'mobile_dock';
-   if(node.closest('.site-header'))return 'header';
+   if(node.closest('.site-header')||node.closest('.guide-header, header > nav.shell'))return 'header';
+   if(node.closest('.guide-actions, .calc-contact'))return 'contact';
    const section=node.closest('section[id]')?.id;
    return sections.has(section)?section:'footer';
   };
