@@ -1,0 +1,42 @@
+/* Recovery consultation. The channel opens without a script or form submission. */
+a.hr-kakao {display:inline-flex;align-items:center;justify-content:center;gap:8px;
+ background:#fee500;color:#301d15;border-radius:6px;text-decoration:none;
+ padding:12px 16px;font-weight:700;font-size:15px;line-height:1.45;
+ min-height:49px;box-sizing:border-box;white-space:nowrap}
+a.hr-kakao:hover {background:#f6d900;color:#261a13}
+a.hr-kakao:focus-visible {outline:3px solid #93662b;outline-offset:3px}
+.hr-bubble {flex:none;display:block}
+.visual-version .hero-actions {flex-flow:row wrap;align-items:center;gap:12px}
+.visual-version .hero-actions .button,.visual-version .hero-actions a.hero-kakao {
+ padding:12px 16px;min-height:52px;font-size:14px;gap:10px}
+.hero-actions .text-link {white-space:nowrap}
+.visual-version .contact-actions>a.contact-kakao {background:#fee500;border-color:#fee500;color:#301d15;white-space:normal}
+.visual-version .contact-actions>a.contact-kakao:hover {background:#f6d900}
+.visual-version .contact-actions>.contact-kakao small,
+.visual-version .contact-actions>.contact-kakao>span:last-child {color:#533721}
+.contact-kakao .hr-bubble {justify-self:center;width:28px;height:28px}
+.intake-intro .intake-kakao {display:flex;width:fit-content;margin-top:18px;font-size:14px;min-height:44px}
+.calc-contact {display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px}
+.guide-actions .hr-kakao {font-family:inherit}
+@media (max-width:800px) {
+ .visual-version .mobile-contact-bar {grid-template-columns:1fr 1fr 1fr;gap:6px}
+ .visual-version .mobile-contact-bar>a {justify-content:center;white-space:nowrap;
+  padding:8px 2px;gap:5px;font-size:clamp(11px,3.2vw,14px);font-weight:700}
+ .visual-version .mobile-contact-bar>a>span:last-child {display:none}
+ .visual-version .mobile-contact-bar>a.dock-kakao {background:#fee500;color:#301d15}
+ .visual-version .mobile-contact-bar .hr-bubble {width:17px;height:17px}
+ .visual-version .mobile-contact-bar .ui-icon {margin:0}
+ .visual-version .intake-intro .intake-kakao {display:none}
+}
+@media (max-width:560px) {
+ .guide-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .guide-actions .guide-button {grid-column:1/-1}
+ .guide-actions a {justify-content:center;min-width:0;min-height:48px;gap:6px;padding-inline:4px;font-size:14px}
+ .guide-actions .hr-bubble {width:17px;height:17px}
+ .calc-contact {width:100%;justify-content:space-between}
+}
+@media (max-width:355px) {
+ .visual-version .mobile-contact-bar {gap:4px;padding-inline:7px}
+ .visual-version .mobile-contact-bar>a {gap:3px}
+ .guide-actions a {font-size:13px}
+}

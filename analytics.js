@@ -152,6 +152,21 @@
     if(node.matches('a[href^="tel:"]'))emit('click_to_call',{cta_location:placement(node)});
     if(node.matches('a[href]')){
      const url=new URL(node.href,env.location.href);
+     if(url.href==='https://pf.kakao.com/_vbSSn/chat' &&
+        /^G-[A-Z0-9]+$/.test(config.measurementId||'') &&
+        !env.navigator?.globalPrivacyControl && env.navigator?.doNotTrack!=='1'){
+      // Use the existing Google tag. Never forward the chat URL or any intake fields.
+      const entry=new URL(context.analytics_page_location);
+      const term=entry.searchParams.get('utm_term');
+      const location=node.closest('.guide-actions')?'guide':node.closest('.calc-contact')?'calculator':placement(node);
+      const params={send_to:config.measurementId,cta_location:location,contact_method:'kakao',
+       page_location:entry.href,page_referrer:context.analytics_page_referrer,
+       allow_google_signals:false,allow_ad_personalization_signals:false};
+      if(terms.has(term))params.registered_keyword=term;
+      if(debug)params.debug_mode=true;
+      const send=function(){push(arguments);};
+      send('event','kakao_click',params);
+     }
      if(url.hostname==='map.naver.com'){
       const place=url.pathname.replace(/\/$/,'')==='/p/entry/place/2000521595';
       const booking=place&&/^\/booking(?:[/?]|$)/.test(url.searchParams.get('placePath')||'');
